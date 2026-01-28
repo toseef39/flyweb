@@ -30,7 +30,7 @@ function App() {
 
           {/* WhatsApp Button */}
           <a
-            href="https://wa.me/17823039887"
+            href="https://wa.me/19027059056"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block transform hover:scale-105 transition-transform duration-200"
